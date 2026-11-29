@@ -8,7 +8,7 @@ networks and machine learning.
 recall on the weakest classes rose from **59% to 72%** (truck) and **64% to 80%**
 (horse). Animal recall fell from 92% to 88%.
 
-![Confusion matrices of the best model on the test split](assets/confusion_best_model.png)
+[Confusion matrices of the best model on the test split](assets/confusion_best_model.png)
 
 ## The problem
 
@@ -24,7 +24,7 @@ Ships are removed and the other nine classes are regrouped:
 Always predicting "animals" would already score 54.9% on the test split, so per-class
 recall matters as much as accuracy.
 
-![One CIFAR-10 image per original class](assets/sample_images.png)
+[One CIFAR-10 image per original class](assets/sample_images.png)
 
 All three splits are drawn from the 50,000-image CIFAR-10 training set (seed 42):
 13,507 training, 4,503 validation and 4,503 test images after removing ships.
@@ -49,7 +49,7 @@ All figures are on the test split.
 
 Baseline m3 on the test split, for comparison with the best model above:
 
-![Confusion matrices of the m3 baseline on the test split](assets/confusion_m3_baseline.png)
+[Confusion matrices of the m3 baseline on the test split](assets/confusion_m3_baseline.png)
 
 | Step | Epochs | Accuracy | Mean recall | airplane/auto | truck | animals | horse |
 |---|---|---|---|---|---|---|---|
@@ -68,9 +68,9 @@ Baseline m3 on the test split, for comparison with the best model above:
 - **Max pooling beat average pooling** on accuracy and learning speed here, although
   average pooling had the higher truck recall.
 
-![Average images per class in a batch, before and after weighted sampling](assets/batch_balance.png)
+[Average images per class in a batch, before and after weighted sampling](assets/batch_balance.png)
 
-![Loss and accuracy curves of the best model](assets/curves_best_model.png)
+[Loss and accuracy curves of the best model](assets/curves_best_model.png)
 
 ## Limitations
 
